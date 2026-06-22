@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EmotionRecognition</string>
+    <string name="title_emotion_recognition">Emotion Recognition</string>
+    <string name="hint_select_image">Select an image</string>
+    <string name="hint_click_recognize">Click \"Recognize\" to detect emotion</string>
+    <string name="hint_result_area">Recognition result will appear here</string>
+    <string name="btn_gallery">GALLERY</string>
+    <string name="btn_camera">CAMERA</string>
+    <string name="btn_recognize">RECOGNIZE</string>
+    <string name="toast_select_image_first">Please select an image first</string>
+    <string name="toast_model_running">Model is still running</string>
+    <string name="toast_recognize_fail">Recognition failed</string>
+    <string name="recognizing">Recognizing…</string>
+    <string name="result_emotion">Detected Emotion: </string>
+    <string name="result_confidence">Confidence: </string>
+    <string name="result_all_probabilities">All Probabilities:</string>
+    <string name="explain_title">Help</string>
+    <string name="explain_emotion_recognition">This feature uses a MindSpore Lite model to recognize facial expressions from images. You can take a photo or select one from the gallery. The model detects 7 types of emotions: Angry, Disgust, Fear, Happy, Sad, Surprise, and Neutral.</string>
+    <string name="title_emotion_camera">Real-time Emotion</string>
+    <string name="waiting_detection">Detecting…</string>
+    <string name="explain_emotion_camera">This feature uses the front camera to detect facial expressions in real-time. Point the camera at a face and the detected emotion will be displayed on screen with an emoji and confidence score.</string>
+</resources>

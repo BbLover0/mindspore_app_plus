@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EmotionRecognition</string>
+    <string name="title_emotion_recognition">表情识别</string>
+    <string name="hint_select_image">选择图片</string>
+    <string name="hint_click_recognize">点击"识别"按钮检测表情</string>
+    <string name="hint_result_area">识别结果将在此处显示</string>
+    <string name="btn_gallery">相册</string>
+    <string name="btn_camera">拍照</string>
+    <string name="btn_recognize">识别</string>
+    <string name="toast_select_image_first">请先选择一张图片</string>
+    <string name="toast_model_running">模型正在运行中</string>
+    <string name="toast_recognize_fail">识别失败</string>
+    <string name="recognizing">正在识别…</string>
+    <string name="result_emotion">检测到的表情：</string>
+    <string name="result_confidence">置信度：</string>
+    <string name="result_all_probabilities">所有概率：</string>
+    <string name="explain_title">帮助</string>
+    <string name="explain_emotion_recognition">该功能使用MindSpore Lite模型识别图片中的面部表情。您可以拍照或从相册中选择图片。模型可检测7种表情：愤怒、厌恶、恐惧、开心、悲伤、惊讶和平静。</string>
+    <string name="title_emotion_camera">实时表情识别</string>
+    <string name="waiting_detection">检测中…</string>
+    <string name="explain_emotion_camera">该功能使用前置摄像头实时检测面部表情。将摄像头对准人脸，检测到的表情将以emoji和置信度的形式实时显示在屏幕上。</string>
+</resources>
